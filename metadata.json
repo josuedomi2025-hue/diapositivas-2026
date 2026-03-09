@@ -1,0 +1,5 @@
+{
+  "name": "SciReview AI: Advanced Sports Medicine Review Generator",
+  "description": "Postgraduate-level academic presentation generator for sports medicine and physiotherapy, producing indexed-quality narrative reviews with verified DOIs and evidence levels.",
+  "requestFramePermissions": []
+}
